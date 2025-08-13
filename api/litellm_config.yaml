@@ -1,0 +1,12 @@
+model_list:
+  - model_name: deepseek-r1:7b
+    litellm_params:
+      model: ollama/deepseek-r1:7b
+      api_base: http://ollama:11434
+      api_key: dummy
+      stream: false
+      temperature: 0.2
+
+server:
+  host: 0.0.0.0
+  port: 4000 
